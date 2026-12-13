@@ -1,0 +1,6 @@
+{
+  "name": "OneTube",
+  "description": "Native Android LAN-first media client for OneTube with Media3 playback, OneTok feed, SAF local indexing, and 3-way SQLite sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

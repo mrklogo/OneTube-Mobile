@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OneTube</string>
+
+    <!-- Navigatie (5 hoofdtabs) -->
+    <string name="nav_home">Home</string>
+    <string name="nav_onetok">OneTok</string>
+    <string name="nav_playlists">Playlists</string>
+    <string name="nav_history">Geschiedenis</string>
+    <string name="nav_settings">Instellingen</string>
+
+    <!-- Algemene acties -->
+    <string name="action_search">Zoeken</string>
+    <string name="action_clear_search">Zoekopdracht wissen</string>
+    <string name="action_back">Terug</string>
+    <string name="action_close">Sluiten</string>
+    <string name="action_cancel">Annuleren</string>
+    <string name="action_save">Opslaan</string>
+    <string name="action_confirm">Bevestigen</string>
+    <string name="action_delete">Verwijderen</string>
+    <string name="action_remove">Verwijderen</string>
+    <string name="action_rename">Hernoemen</string>
+    <string name="action_retry">Opnieuw proberen</string>
+    <string name="action_sync_now">Nu synchroniseren</string>
+    <string name="action_settings">Instellingen</string>
+    <string name="action_pair_server">Server koppelen</string>
+    <string name="action_unpair">Server ontkoppelen</string>
+    <string name="action_scan_local">Lokale mappen scannen</string>
+    <string name="action_add_folder">Map toevoegen</string>
+    <string name="action_create">Aanmaken</string>
+    <string name="action_add">Toevoegen</string>
+    <string name="action_more_options">Meer opties</string>
+    <string name="action_download">Downloaden</string>
+    <string name="action_download_offline">Offline downloaden</string>
+    <string name="action_downloaded">Gedownload</string>
+    <string name="action_downloading">Downloaden…</string>
+    <string name="action_delete_download">Download verwijderen</string>
+    <string name="action_pin_download">Download vastpinnen</string>
+    <string name="action_unpin_download">Losmaken</string>
+    <string name="action_add_to_playlist">Toevoegen aan afspeellijst</string>
+    <string name="action_watch_later">Later bekijken</string>
+    <string name="action_not_interested">Niet geïnteresseerd</string>
+    <string name="action_undo_not_interested">Niet geïnteresseerd opheffen</string>
+    <string name="action_subscribe">Abonneren</string>
+    <string name="action_subscribed">Geabonneerd</string>
+    <string name="action_like">Leuk</string>
+    <string name="action_dislike">Niet leuk</string>
+    <string name="action_play_all">Alles afspelen</string>
+    <string name="action_copy">Kopiëren</string>
+
+    <!-- Status & Banners -->
+    <string name="status_online">Verbonden met %1$s</string>
+    <string name="status_offline">Offlinemodus — lokale en gedownloade media beschikbaar</string>
+    <string name="status_unpaired">Niet gekoppeld aan een server</string>
+    <string name="status_syncing">Synchroniseren…</string>
+    <string name="status_scanning">Lokale mappen scannen…</string>
+    <string name="status_version_unsupported">Serverversie komt niet overeen. Werk OneTube bij.</string>
+    <string name="status_auth_revoked">Apparaatkoppeling is ingetrokken of verlopen. Koppel opnieuw.</string>
+    <string name="status_unavailable_badge">Niet beschikbaar</string>
+    <string name="status_local_badge">Lokaal</string>
+    <string name="status_downloaded_badge">Offline</string>
+    <string name="status_server_badge">LAN</string>
+    <string name="status_series_badge">Serie · %1$d</string>
+    <string name="status_pinned_badge">Vastgepind</string>
+
+    <!-- Home, Categorieën & Zoeken -->
+    <string name="search_placeholder">Zoek video\'s, kanalen, afspeellijsten…</string>
+    <string name="category_all">Alles</string>
+    <string name="category_subscribed">Geabonneerd</string>
+    <string name="category_gaming">Gaming</string>
+    <string name="category_history">Geschiedenis</string>
+    <string name="category_news">Nieuws</string>
+    <string name="category_other">Overig</string>
+    <string name="category_offline_only">Alleen offline</string>
+    <string name="home_section_continue_watching">Verder kijken</string>
+    <string name="search_section_channels">Kanalen</string>
+    <string name="search_section_videos">Video\'s</string>
+    <string name="search_section_playlists">Playlists</string>
+    <string name="empty_home_title">Je lokale bioscoop staat klaar</string>
+    <string name="empty_home_subtitle">Koppel met een OneTube-server op je lokale netwerk of voeg een lokale mediamap toe via Storage Access Framework.</string>
+    <string name="empty_category_title">Geen video\'s in deze categorie</string>
+    <string name="empty_category_subtitle">Voeg eigen trefwoorden toe in Instellingen of kies Alles.</string>
+    <string name="empty_search_title">Geen overeenkomende resultaten</string>
+    <string name="empty_search_subtitle">Probeer andere zoekwoorden of wis je zoekopdracht.</string>
+    <string name="video_views_format">%1$s weergaven</string>
+    <string name="video_unavailable_toast">Deze video is momenteel niet beschikbaar op de server en heeft geen lokale kopie.</string>
+
+    <!-- OneTok -->
+    <string name="empty_onetok_title">Nog geen OneTok-clips</string>
+    <string name="empty_onetok_subtitle">Voeg een lokale OneTok-map toe of koppel met een server met geconfigureerde OneTok-roots.</string>
+    <string name="onetok_muted">Gedempt</string>
+    <string name="onetok_unmuted">Geluid aan</string>
+    <string name="onetok_speed_2x">2x snelheid</string>
+    <string name="onetok_cache_button">Cache clips</string>
+    <string name="onetok_cache_dialog_title">OneTok-clips offline cachen</string>
+    <string name="onetok_cache_count_option">Cache %1$d OneTok-clips</string>
+    <string name="onetok_caching_progress">%1$d / %2$d clips cachen…</string>
+    <string name="onetok_cache_done">%1$d OneTok-clips gecachet</string>
+    <string name="onetok_cache_clear">OneTok-cache legen</string>
+    <string name="onetok_cache_cleared">OneTok-cache geleegd</string>
+    <string name="onetok_cache_summary">%1$d clips gecachet (%2$s)</string>
+
+    <!-- Kanaal -->
+    <string name="channel_videos_count">%1$d video\'s</string>
+    <string name="channel_tab_videos">Video\'s</string>
+    <string name="channel_tab_series">Series</string>
+    <string name="channel_series_episodes_count">%1$d afleveringen</string>
+    <string name="channel_no_series">Geen series gevonden voor dit kanaal</string>
+
+    <!-- Playlists & Downloads -->
+    <string name="playlists_subtab_playlists">Afspeellijsten</string>
+    <string name="playlists_subtab_downloads">Downloads</string>
+    <string name="playlists_section_watch_later">Later bekijken</string>
+    <string name="playlists_section_liked">Gelikete video\'s</string>
+    <string name="playlists_section_folder_series">Opgeslagen map-series</string>
+    <string name="playlists_section_custom">Eigen afspeellijsten</string>
+    <string name="library_create_playlist">Nieuwe afspeellijst</string>
+    <string name="playlist_watch_later_default">Later bekijken</string>
+    <string name="playlist_liked_title">Gelikete video\'s</string>
+    <string name="playlist_title_label">Titel van afspeellijst</string>
+    <string name="playlist_description_label">Beschrijving (optioneel)</string>
+    <string name="playlist_rename_title">Afspeellijst hernoemen</string>
+    <string name="playlist_delete_confirm_title">Afspeellijst verwijderen?</string>
+    <string name="playlist_delete_confirm_body">Hiermee verwijder je de afspeellijst en alle items op alle gesynchroniseerde apparaten.</string>
+    <string name="playlist_items_count">%1$d video\'s</string>
+    <string name="playlist_download_started">Offline download gestart voor %1$d video\'s</string>
+    <string name="empty_downloads">Nog geen offline downloads</string>
+    <string name="empty_playlist_items">Geen video\'s in deze afspeellijst</string>
+    <string name="empty_liked_videos">Nog geen gelikete video\'s</string>
+    <string name="empty_custom_playlists">Nog geen eigen afspeellijsten</string>
+    <string name="move_up">Omhoog verplaatsen</string>
+    <string name="move_down">Omlaag verplaatsen</string>
+    <string name="downloads_storage_usage">%1$s gebruikt van %2$d GB limiet</string>
+    <string name="downloads_cleanup_watched">Bekeken downloads opruimen</string>
+    <string name="downloads_cleaned_toast">%1$d bekeken downloads verwijderd (%2$s vrijgemaakt)</string>
+
+    <!-- Geschiedenis -->
+    <string name="history_title">Geschiedenis</string>
+    <string name="history_group_today">Vandaag</string>
+    <string name="history_group_yesterday">Gisteren</string>
+    <string name="history_group_earlier">Eerder</string>
+    <string name="history_clear_all">Geschiedenis wissen</string>
+    <string name="history_clear_confirm_title">Kijkgeschiedenis wissen?</string>
+    <string name="history_clear_confirm_body">Alle items in de kijkgeschiedenis worden verwijderd en als verwijderd gesynchroniseerd.</string>
+    <string name="history_cleared_toast">Kijkgeschiedenis gewist</string>
+    <string name="empty_history">Nog geen kijkgeschiedenis</string>
+    <string name="clear_history_item">Uit geschiedenis verwijderen</string>
+
+    <!-- Afspeler -->
+    <string name="player_play">Afspelen</string>
+    <string name="player_pause">Pauzeren</string>
+    <string name="player_previous">Vorige</string>
+    <string name="player_next">Volgende</string>
+    <string name="player_rewind_10">10 seconden terug</string>
+    <string name="player_forward_10">10 seconden vooruit</string>
+    <string name="player_fullscreen">Volledig scherm schakelen</string>
+    <string name="player_minimize">Minimaliseren naar mini-player</string>
+    <string name="player_expand">Speler uitklappen</string>
+    <string name="player_pip">Beeld-in-beeld</string>
+    <string name="player_subtitles">Ondertitels</string>
+    <string name="player_subtitles_off">Uit</string>
+    <string name="player_quality">Kwaliteit</string>
+    <string name="player_quality_auto">Automatisch (hoogste)</string>
+    <string name="player_speed">Afspeelsnelheid</string>
+    <string name="player_upscaler">GPU Upscaler (CAS)</string>
+    <string name="player_upscaler_active">CAS Actief</string>
+    <string name="player_chapters">Hoofdstukken</string>
+    <string name="player_queue">Serie-wachtrij</string>
+    <string name="player_queue_playlist">Afspeellijst-wachtrij</string>
+    <string name="player_queue_collapsed_subtitle">%1$d van %2$d · Tik om uit te klappen</string>
+    <string name="player_similar_videos">Vergelijkbare video\'s</string>
+    <string name="player_comments">Reacties (%1$d)</string>
+    <string name="player_no_comments">Geen gecachete reacties</string>
+    <string name="player_description">Beschrijving</string>
+    <string name="player_sponsorblock_skipped">%1$s-segment overgeslagen</string>
+    <string name="player_subtitle_embedded">Ingesloten</string>
+    <string name="player_subtitle_sidecar">Sidecar</string>
+    <string name="player_subtitle_bitmap">Bitmap</string>
+    <string name="player_track_default_label">Spoor %1$d</string>
+    <string name="player_error_offline">Stream niet beschikbaar — server of opslag is offline.</string>
+    <string name="player_error_busy">Server is druk. Opnieuw proberen…</string>
+
+    <!-- Koppelen & Discovery -->
+    <string name="pairing_title">Koppelen met OneTube-server</string>
+    <string name="pairing_subtitle">Werkt 100% zonder internet via Wi-Fi, hotspot, Ethernet, USB of Bluetooth PAN.</string>
+    <string name="pairing_discover_button">LAN scannen (UDP 47821)</string>
+    <string name="pairing_discovering">Alle lokale interfaces scannen…</string>
+    <string name="pairing_discovered_servers">Gevonden servers</string>
+    <string name="pairing_no_servers_found">Geen servers reageerden op UDP-broadcast. Mobiele hotspots blokkeren soms broadcasts — voer het host-IP hieronder handmatig in.</string>
+    <string name="pairing_manual_title">Handmatig IPv4-adres of hostnaam</string>
+    <string name="pairing_manual_hint">bijv. 192.168.1.10 of 192.168.137.1</string>
+    <string name="pairing_device_name_label">Naam van dit apparaat</string>
+    <string name="pairing_connect_button">Verbinden</string>
+    <string name="pairing_code_title">Goedkeuren op host</string>
+    <string name="pairing_code_instruction">Open het OneTube Host-beheerpaneel, controleer of deze 6-cijferige code overeenkomt en klik op Goedkeuren.</string>
+    <string name="pairing_waiting">Wachten op goedkeuring van de host…</string>
+    <string name="pairing_rejected">Koppelingsverzoek is geweigerd door de host.</string>
+    <string name="pairing_expired">Koppelingsverzoek is verlopen. Probeer het opnieuw.</string>
+    <string name="pairing_error_unreachable">Kan server op %1$s:8765 niet bereiken</string>
+    <string name="pairing_success">Gekoppeld met %1$s</string>
+
+    <!-- Lokale SAF-mappen -->
+    <string name="local_roots_title">Lokale mediamappen (SAF)</string>
+    <string name="local_roots_subtitle">Kies mappen via Android Storage Access Framework. Submappen worden automatisch gekoppeld aan Kanalen en Series.</string>
+    <string name="local_roots_add_media">Videomap toevoegen</string>
+    <string name="local_roots_add_onetok">OneTok-map toevoegen</string>
+    <string name="local_roots_kind_media">Video\'s</string>
+    <string name="local_roots_kind_onetok">OneTok</string>
+    <string name="local_roots_status_online">Online</string>
+    <string name="local_roots_status_offline">Offline</string>
+    <string name="local_roots_status_degraded">Verminderd</string>
+    <string name="local_roots_status_suspect">Verdacht (verwijderingen gepauzeerd)</string>
+    <string name="local_roots_empty">Nog geen lokale mappen toegevoegd.</string>
+    <string name="local_roots_confirm_removals">Verwijderingen bevestigen</string>
+
+    <!-- Instellingen -->
+    <string name="settings_title">Instellingen</string>
+    <string name="settings_section_appearance_language">Uiterlijk &amp; Taal</string>
+    <string name="settings_section_offline_storage">Offline &amp; Opslag</string>
+    <string name="settings_section_playback_upscaling">Afspelen &amp; GPU Upscaling</string>
+    <string name="settings_section_categories">Categorieën &amp; Trefwoorden</string>
+    <string name="settings_section_ytdlp">yt-dlp / YTDLnis Command Generator</string>
+    <string name="settings_section_data_management">Gegevensbeheer</string>
+    <string name="settings_section_sync">Server &amp; Synchronisatie</string>
+
+    <string name="settings_theme">Thema</string>
+    <string name="settings_theme_system">Systeem</string>
+    <string name="settings_theme_light">Licht</string>
+    <string name="settings_theme_dark">Donker</string>
+    <string name="settings_theme_amoled">True AMOLED Dark</string>
+    <string name="settings_theme_dark_gray">Donkergrijs</string>
+    <string name="settings_accent_color">Accentkleur</string>
+    <string name="settings_language">App-taal</string>
+    <string name="settings_language_system">Systeem</string>
+    <string name="settings_language_nl">Nederlands</string>
+    <string name="settings_language_en">English</string>
+
+    <string name="settings_storage_limit">Opslaglimiet downloads: %1$d GB</string>
+    <string name="settings_download_resolution">Voorkeursdownloadresolutie</string>
+    <string name="settings_reset_progress_10d">Onafgemaakte voortgang resetten na 10 dagen</string>
+
+    <string name="settings_background_playback">Achtergrondweergave &amp; vergrendelscherm</string>
+    <string name="settings_gpu_upscaler">GPU Upscaling (Catmull-Rom + CAS)</string>
+    <string name="settings_gpu_upscaler_strength">Verscherpingssterkte</string>
+    <string name="settings_strength_low">Laag</string>
+    <string name="settings_strength_normal">Normaal</string>
+    <string name="settings_strength_high">Hoog</string>
+    <string name="settings_gpu_upscaler_low_res_only">Alleen ≤ 720p upscalen (nul overhead boven 720p)</string>
+
+    <string name="settings_autoplay_series">Volgende in serie automatisch afspelen</string>
+    <string name="settings_volume_normalization">Volumenormalisatie</string>
+    <string name="settings_max_height">Voorkeur maximale streamresolutie</string>
+    <string name="settings_max_height_unlimited">Hoogst beschikbaar</string>
+    <string name="settings_playback_speed">Standaard afspeelsnelheid</string>
+    <string name="settings_subtitle_language">Voorkeurstaal ondertitels (BCP-47)</string>
+    <string name="settings_subtitle_language_hint">bijv. nl, en, en-US (leeg = eerste spoor)</string>
+    <string name="settings_subtitle_display_mode">Ondertitelweergave</string>
+    <string name="settings_subtitle_mode_rollup">Doorrollen (twee regels)</string>
+    <string name="settings_subtitle_mode_replace">Vervangen bij volgende</string>
+    <string name="settings_sponsorblock">SponsorBlock automatisch overslaan</string>
+    <string name="settings_sb_sponsor">Sponsor</string>
+    <string name="settings_sb_intro">Intro</string>
+    <string name="settings_sb_outro">Outro</string>
+    <string name="settings_sb_selfpromo">Zelfpromotie</string>
+    <string name="settings_sb_interaction">Interactieherinnering</string>
+
+    <string name="settings_category_select_label">Categorie</string>
+    <string name="settings_category_keyword_hint">Trefwoord toevoegen (bijv. minecraft)</string>
+    <string name="settings_category_default_keywords">Standaard trefwoorden: %1$s</string>
+    <string name="settings_category_custom_empty">Nog geen eigen trefwoorden voor deze categorie.</string>
+
+    <string name="ytdlp_url_hint">Plak YouTube video-, kanaal- of playlistlink</string>
+    <string name="ytdlp_quality_label">Maximale resolutie</string>
+    <string name="ytdlp_codec_label">Videocodec</string>
+    <string name="ytdlp_preview_label">Live commando-voorbeeld</string>
+    <string name="ytdlp_copy_command">Kopieer commando</string>
+    <string name="ytdlp_copy_options">Alleen opties</string>
+    <string name="ytdlp_open_ytdlnis">Open YTDLnis</string>
+    <string name="ytdlp_copied_toast">Gekopieerd naar klembord</string>
+
+    <string name="data_backup_sqlite">SQLite-backup opslaan</string>
+    <string name="data_restore_sqlite">SQLite-backup herstellen</string>
+    <string name="data_export_json">Open JSON exporteren</string>
+    <string name="data_import_json">Open JSON importeren</string>
+    <string name="data_reset_algorithm">Algoritme resetten</string>
+    <string name="data_clear_history">Kijkgeschiedenis wissen</string>
+    <string name="data_clear_thumbnails">Thumbnailcache legen</string>
+    <string name="data_backup_success">SQLite-backup veilig opgeslagen</string>
+    <string name="data_restore_success">SQLite-backup gecontroleerd en hersteld</string>
+    <string name="data_restore_failed">Backup-integriteitscontrole mislukt</string>
+    <string name="data_export_json_success">Open JSON geëxporteerd</string>
+    <string name="data_import_json_success">%1$d records geïmporteerd (klaar voor sync)</string>
+    <string name="data_import_json_failed">Ongeldig Open JSON-bestand</string>
+    <string name="data_algorithm_reset_toast">Aanbevelingsaffiniteit en verborgen items gereset</string>
+    <string name="data_thumbnails_cleared_toast">Thumbnailcache geleegd</string>
+
+    <string name="settings_device_id">Apparaat-ID</string>
+    <string name="settings_sync_rev">Sync-rev %1$d · Catalogus-rev %2$d</string>
+    <string name="settings_clock_offset">Klokverschil: %1$d ms</string>
+    <string name="settings_server_host">Serveradres: %1$s</string>
+    <string name="settings_client_version">Clientversie %1$s (API v1)</string>
+
+    <!-- Verbindingsstatus-pil -->
+    <string name="pill_lan_connected">LAN verbonden</string>
+    <string name="pill_offline">Offline</string>
+    <string name="pill_syncing">Synchroniseren…</string>
+    <string name="pill_unpaired">Niet gekoppeld</string>
+
+    <!-- Kanaal serie opslaan -->
+    <string name="channel_tab_playlists">Afspeellijsten</string>
+    <string name="action_save_series">Serie opslaan</string>
+    <string name="series_saved_toast">Serie opgeslagen bij Afspeellijsten</string>
+
+    <!-- Speler extra's -->
+    <string name="player_skip_sponsor">%1$s overslaan</string>
+    <string name="player_mute">Dempen</string>
+    <string name="player_unmute">Geluid aan</string>
+    <string name="player_comments_sheet_title">Topreacties (%1$d)</string>
+    <string name="player_comments_tap_to_open">Tik om topreacties te bekijken</string>
+    <string name="player_likes_format">%1$s likes</string>
+
+    <!-- OneTok extra's -->
+    <string name="onetok_previous_clip">Vorige clip</string>
+    <string name="onetok_next_clip">Volgende clip</string>
+    <string name="onetok_info_comments">Info &amp; reacties</string>
+    <string name="onetok_save_offline">Offline opslaan</string>
+    <string name="onetok_saved_offline">Offline opgeslagen</string>
+    <string name="onetok_sync_server">Synchroniseer met server</string>
+
+    <!-- Downloads extra's -->
+    <string name="downloads_storage_free">%1$s vrij op apparaat</string>
+    <string name="downloads_active_section">Actieve downloads</string>
+    <string name="downloads_completed_section">Offline opgeslagen</string>
+    <string name="downloads_pause">Pauzeren</string>
+    <string name="downloads_resume">Hervatten</string>
+    <string name="downloads_paused">Gepauzeerd</string>
+    <string name="downloads_speed_format">%.1f MB/s</string>
+    <string name="downloads_onetok_batches">OneTok-batches cachen</string>
+
+    <!-- Instellingen extra's -->
+    <string name="settings_last_sync">Laatste sync: %1$s</string>
+    <string name="settings_last_sync_never">Nog niet gesynchroniseerd</string>
+    <string name="settings_battery_friendly">Accu-vriendelijk profiel (lagere resolutie/decodering op batterij)</string>
+    <string name="settings_local_external_srt">Lokale externe .srt-bestanden laden</string>
+    <string name="settings_onetok_auto_next">OneTok automatisch naar volgende clip</string>
+    <string name="ytdlp_ytdlnis_tip">Stel in YTDLnis je hoofdmap (bijv. Movies/Youtube) in bij Instellingen → Mappen; deze relatieve -o-templates ordenen kanalen en series automatisch daarbinnen.</string>
+    <string name="local_roots_regrant_access">Toegang opnieuw geven</string>
+    <string name="status_version_unsupported_title">Update vereist</string>
+    <string name="welcome_card_title">Welkom bij OneTube</string>
+    <string name="welcome_card_subtitle">Koppel met je OneTube PC-server op je lokale netwerk of kies een lokale videomap om direct offline te kijken.</string>
+    <string name="action_pair_pc_server">Koppel met PC-server</string>
+    <string name="action_choose_local_folder">Kies lokale videomap</string>
+</resources>
