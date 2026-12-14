@@ -9,11 +9,11 @@ plugins {
 }
 
 android {
-  namespace = "com.example"
+  namespace = "nl.onetube"
   compileSdk { version = release(36) { minorApiLevel = 1 } }
 
   defaultConfig {
-    applicationId = "com.aistudio.onetube.kxmpzq"
+    applicationId = "nl.onetube"
     minSdk = 24
     targetSdk = 35
     versionCode = 20000

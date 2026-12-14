@@ -15,17 +15,17 @@
 -keepclasseswithmembers class kotlinx.serialization.json.** {
     kotlinx.serialization.KSerializer serializer(...);
 }
--keep,includedescriptorclasses class com.example.**$$serializer { *; }
--keepclassmembers class com.example.** {
+-keep,includedescriptorclasses class nl.onetube.**$$serializer { *; }
+-keepclassmembers class nl.onetube.** {
     *** Companion;
 }
--keepclasseswithmembers class com.example.** {
+-keepclasseswithmembers class nl.onetube.** {
     kotlinx.serialization.KSerializer serializer(...);
 }
 
 # Moshi & Reflective/KSP JSON adapters
 -keep class com.squareup.moshi.** { *; }
--keep class com.example.**JsonAdapter { *; }
+-keep class nl.onetube.**JsonAdapter { *; }
 -keepclasseswithmembers class * {
     @com.squareup.moshi.* <methods>;
 }
@@ -43,8 +43,8 @@
 # AndroidX Media3 (ExoPlayer, Session, Effect / GL GPU Upscaler)
 -keep class androidx.media3.** { *; }
 -keepclassmembers class androidx.media3.effect.** { *; }
--keepclassmembers class com.example.player.CasUpscalerEffect { *; }
--keepclassmembers class com.example.player.CasShaderProgram { *; }
+-keepclassmembers class nl.onetube.player.CasUpscalerEffect { *; }
+-keepclassmembers class nl.onetube.player.CasShaderProgram { *; }
 -dontwarn androidx.media3.**
 
 # OkHttp & Okio
@@ -61,6 +61,6 @@
 -dontwarn coil.**
 
 # OneTube data models & network DTOs
--keep class com.example.data.model.** { *; }
--keep class com.example.network.** { *; }
--keep class com.example.sync.** { *; }
+-keep class nl.onetube.data.model.** { *; }
+-keep class nl.onetube.network.** { *; }
+-keep class nl.onetube.sync.** { *; }
